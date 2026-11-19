@@ -11,7 +11,7 @@ const promesa = new Promise((resolve, reject) => {
 
 const retorno = promesa.then(resolucao => {
   console.log(resolucao);
-  return 'Teste'
+  return 'Teste';
 })
 
 console.log(retorno)
