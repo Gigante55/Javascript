@@ -9,9 +9,17 @@ const promesa = new Promise((resolve, reject) => {
   }
 });
 
-const retorno = promesa.then(resolucao => {
-  console.log(resolucao);
-  return 'Teste';
+const retorno = promesa
+.then(resolucao => {
+  console.log(retorno);
+  resolucao.promisao = 'Designer';
+  return resolucao;
+})
+.then(resolucao => {
+  console.log(resolucao)
+})
+.catch(rejeitada => {
+  console.log(rejeitada)
 })
 
 console.log(retorno)
