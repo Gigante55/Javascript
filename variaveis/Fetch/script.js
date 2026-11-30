@@ -1,7 +1,9 @@
-const cep = fetch('https://viacep.com.br/ws/01001000/json/');
+const cep = fetch('./style.css');
 
 cep.then(r => r.json())
 .then(body => {
-  console.log(body);
   const conteudo = document.querySelector('.conteudo');
+  const style = document.createElement('style');
+  style.innerHTML = body;
+  conteudo.appendChild(style) = style;
 });
