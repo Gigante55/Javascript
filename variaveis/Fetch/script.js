@@ -1,9 +1,10 @@
-const cep = fetch('./style.css');
+const sobre = fetch('./sobre.html');
 
-cep.then(r => r.json())
+const div = document.createElement('div')
+
+sobre.then(r => r.text())
 .then(body => {
-  const conteudo = document.querySelector('.conteudo');
-  const style = document.createElement('style');
-  style.innerHTML = body;
-  conteudo.appendChild(style) = style;
+div.innerHTML = body;
+const titulo = div.querySelector('h1');
+console.log(titulo);
 });
