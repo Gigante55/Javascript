@@ -1,10 +1,16 @@
-const sobre = fetch('./sobre.html');
+const imagem = fetch('https://viacep.com.br/ws/01001000/json/');
 
-const div = document.createElement('div')
 
-sobre.then(r => r.text())
+imagem.then(r => {
+  const r2 = r.clone();
+  r.text().then((text) => {
+    console.log(text);
+  })
+  r2.json().then((json) => {
+    console.log(json);
+  })
+  console.log(r);
+})
 .then(body => {
-div.innerHTML = body;
-const titulo = div.querySelector('h1');
-console.log(titulo);
+console.log(body);
 });
