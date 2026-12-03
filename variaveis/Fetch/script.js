@@ -1,16 +1,11 @@
-const imagem = fetch('https://viacep.com.br/ws/01001000/json/');
+// Utilizando a API https://viacep.com.br/ws/${CEP}/json/
+// crie um formulário onde o usuário pode digitar o cep
+// e o endereço completo é retornado ao clicar em buscar
 
+// Utilizando a API https://blockchain.info/ticker
+// retorne no DOM o valor de compra da bitcoin and reais.
+// atualize este valor a cada 30s
 
-imagem.then(r => {
-  const r2 = r.clone();
-  r.text().then((text) => {
-    console.log(text);
-  })
-  r2.json().then((json) => {
-    console.log(json);
-  })
-  console.log(r);
-})
-.then(body => {
-console.log(body);
-});
+// Utilizando a API https://api.chucknorris.io/jokes/random
+// retorne uma piada randomica do chucknorris, toda vez que
+// clicar em próxima
