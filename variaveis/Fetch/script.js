@@ -1,6 +1,21 @@
 // Utilizando a API https://viacep.com.br/ws/${CEP}/json/
 // crie um formulário onde o usuário pode digitar o cep
 // e o endereço completo é retornado ao clicar em buscar
+const inputCep = document.getElementById('cep');
+const btnCep = document.getElementById('btnCep');
+const btnCep = document.querySelector('.resultadoCep');
+
+function buscaCep(event) {
+  event.preventDefault();
+  console.log(event);
+}
+
+function buscaCep(cep) {
+  fetch(`https://viacep.com.br/ws/${cep}/json`)
+  .then(response => response.text())
+  .then()
+}
+
 
 // Utilizando a API https://blockchain.info/ticker
 // retorne no DOM o valor de compra da bitcoin and reais.
