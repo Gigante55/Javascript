@@ -3,7 +3,7 @@
 // e o endereço completo é retornado ao clicar em buscar
 const inputCep = document.getElementById('cep');
 const btnCep = document.getElementById('btnCep');
-const btnCep = document.querySelector('.resultadoCep');
+const resultadoCep = document.querySelector('.resultadoCep');
 
 function buscaCep(event) {
   event.preventDefault();
