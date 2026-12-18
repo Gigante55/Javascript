@@ -5,15 +5,20 @@ const inputCep = document.getElementById('cep');
 const btnCep = document.getElementById('btnCep');
 const resultadoCep = document.querySelector('.resultadoCep');
 
-function buscaCep(event) {
+inputCep.addEventListener('keydown', handleClick);
+
+function handleClick(event) {
   event.preventDefault();
-  console.log(event);
+  const cep = inputCep.value; 
+  buscaCep(cep);
 }
 
 function buscaCep(cep) {
-  fetch(`https://viacep.com.br/ws/${cep}/json`)
+  fetch(`https://viacep.com.br/ws/${cep}/json/`)
   .then(response => response.text())
-  .then()
+  .then(body => {
+    resultadoCep.innerText = body;
+  })
 }
 
 
