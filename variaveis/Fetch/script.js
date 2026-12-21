@@ -5,7 +5,7 @@ const inputCep = document.getElementById('cep');
 const btnCep = document.getElementById('btnCep');
 const resultadoCep = document.querySelector('.resultadoCep');
 
-inputCep.addEventListener('keydown', handleClick);
+btnCep.addEventListener('click', handleClick);
 
 function handleClick(event) {
   event.preventDefault();
@@ -25,6 +25,22 @@ function buscaCep(cep) {
 // Utilizando a API https://blockchain.info/ticker
 // retorne no DOM o valor de compra da bitcoin and reais.
 // atualize este valor a cada 30s
+
+const btcDisplay = document.querySelector('.btc');
+
+function fetchBtc() {
+  fetch('https://blockchain.info/ticker')
+  .then(response => response.json())
+  .then(btcJson => {
+    btcDisplay.innerText = ('R$ ' + btcJson.BRL.buy).replace('.', ',');
+  })
+}
+
+setInterval(() => {
+
+})
+
+fetchBtc();
 
 // Utilizando a API https://api.chucknorris.io/jokes/random
 // retorne uma piada randomica do chucknorris, toda vez que
