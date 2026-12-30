@@ -2,7 +2,6 @@ fetch('./dados.json')
 .then(r => r.text())
 .then(jsonText => {
     const jsonFinal = JSON.parse(jsonText);
-    console.log(jsonFinal);
   });
 
   const configuracoes = {
@@ -13,6 +12,4 @@ fetch('./dados.json')
 
   localStorage.cofig = JSON.stringify(configuracoes)
 
-  const stringConfig = ;
-
-  console.log(stringConfig)
+  console.log(JSON.parse(localStorage.config));
